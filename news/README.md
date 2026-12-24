@@ -5,7 +5,7 @@
   
 - December 4. Our [work](https://journals.aps.org/prl/accepted/10.1103/xgzx-67sq) is now accepted by PRL. We propose a way to measure how a proton’s spin is linked to the sideways motion of its quarks, a connection known as the Sivers effect. When an electron strikes a proton, researchers would record where each charged particle goes and add one for a positive charge or subtract one for a negative charge. They would not need to identify the particles or measure their energies. What makes the experiment simple makes the prediction difficult. Even a particle with almost no energy changes the count by one. We show that for the pairs of oppositely charged particles that could upset the prediction, either sign is equally likely to go in a given direction. Their contributions cancel on average over many collisions. The effect of the proton’s spin survives. At the future Electron-Ion Collider, researchers could look for a small difference in the net charge flowing to the left and to the right. We predict that flipping the proton’s spin from up to down will reverse that difference.
 
-  <img src="./Sivers-Fig4-PRL-768.jpg" width="370" height="300">
+  <img src="./Sivers-Fig4-PRL-768.jpg" width="370" height="270">
   
 - August 2 - August 7. Xiaohui visited the Erwin-Schrödinger International Institute for Mathematics and Physics (ESI) at the University of Vienna, a place with blackboards in the bathroom, and attended the Programme "New Paradigms for Harnessing Quantum Field Theory at Colliders", July 27 - August 28, 2026. 
   
